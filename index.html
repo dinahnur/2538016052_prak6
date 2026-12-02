@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page - Tailwind CSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["DM Sans", "sans-serif"],
+          },
+          colors: {
+            'primary': '#2563eb',
+            'secondary': '#1e40af',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- Navbar -->
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between h-16">
+      
+      <!-- Logo -->
+      <a href="#home" class="text-2xl font-bold text-primary">
+        Dina Nurfitriah
+      </a>
+
+      <!-- Menu Desktop -->
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#home" class="text-gray-600 hover:text-primary transition">Home</a>
+        <a href="#tentang" class="text-gray-600 hover:text-primary transition">Tentang</a>
+        <a href="#proyek" class="text-gray-600 hover:text-primary transition">Proyek</a>
+        <a href="#contact" class="text-gray-600 hover:text-primary transition">Kontak</a>
+      </div>
+
+      <!-- Hamburger Button (Mobile) -->
+      <button id="menu-toggle" type="button" class="md:hidden text-gray-600" aria-label="Buka menu navigasi" aria-controls="mobile-menu" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden pb-4">
+      <a href="#home" class="block py-2 text-gray-600 hover:text-primary">Home</a>
+      <a href="#tentang" class="block py-2 text-gray-600 hover:text-primary">Tentang</a>
+      <a href="#proyek" class="block py-2 text-gray-600 hover:text-primary">Proyek</a>
+      <a href="#contact" class="block py-2 text-gray-600 hover:text-primary">Kontak</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="bg-gradient-to-br from-slate-950 via-indigo-800 to-blue-950 text-white">
+  <div class="container mx-auto px-4 py-20 md:py-32">
+    <div class="flex flex-col md:flex-row items-center gap-12">
+
+      <!-- Teks Hero -->
+      <div class="flex-1 text-center md:text-left">
+        <h1 class="text-4xl md:text-5xl lg:text-7xl font-bold leading-tight mb-4">
+          Dina <span class="text-yellow-300">Nurfitriah</span>
+        </h1>
+        <p class="text-lg md:text-xl text-blue-100 mb-8">
+          Front-End Developer <span class="text-yellow-300">|</span> UI Designer
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+          <a href="#proyek" class="bg-yellow-400 text-gray-900 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">
+            Lihat Proyek
+          </a>
+          <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-700 transition">
+            Hubungi Saya
+          </a>
+        </div>
+      </div>
+
+      <!-- Foto Profil -->
+      <div class="flex-1 flex justify-center">
+        <div class="w-72 h-72 md:w-96 md:h-96 rounded-full border-8 border-white/20 overflow-hidden shadow-2xl">
+          <img
+            src="./img/WhatsApp%20Image%202026-11-14%20at%2020.08.21.jpeg"
+            alt="Foto profil Dina Nurfitriah"
+            class="h-full w-full object-cover object-center"
+          >
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="tentang" class="bg-white py-16 md:py-24">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Tentang Saya</h2>
+        <div class="space-y-4 text-gray-600 leading-relaxed">
+          <p>
+            Saya Dina Nurfitriah, tertarik pada Front-End Development dan UI Design. Saya senang mempelajari cara membangun tampilan web yang menarik sekaligus mudah digunakan.
+          </p>
+          <p>
+            Saya terus mengasah kemampuan melalui latihan dan proyek, serta terbuka untuk mempelajari hal baru dan berkolaborasi dalam membuat pengalaman digital yang bermanfaat.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Skills</h2>
+        <ul class="flex flex-wrap gap-3" aria-label="Daftar skills">
+          <li class="rounded-full bg-blue-100 px-4 py-2 font-medium text-blue-800">HTML</li>
+          <li class="rounded-full bg-blue-100 px-4 py-2 font-medium text-blue-800">CSS</li>
+          <li class="rounded-full bg-blue-100 px-4 py-2 font-medium text-blue-800">JavaScript</li>
+          <li class="rounded-full bg-blue-100 px-4 py-2 font-medium text-blue-800">Tailwind</li>
+          <li class="rounded-full bg-blue-100 px-4 py-2 font-medium text-blue-800">React</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="proyek" class="py-16 md:py-24">
+  <div class="container mx-auto px-4">
+    
+    <!-- Header Section -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+        Proyek Saya
+      </h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        Beberapa contoh proyek yang saya kerjakan.
+      </p>
+    </div>
+
+    <!-- Grid Proyek -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Card 1 -->
+      <article class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+        <div class="h-48 overflow-hidden">
+          <img
+            src="https://storage.googleapis.com/ekrutassets/home/deploy/ekrut/releases/20200423101757/public/ckeditor_assets/pictures/2996/content_website-membuat-portofolio-online-behance---EKRUT.jpg"
+            alt="Contoh website portofolio online"
+            class="h-full w-full object-cover"
+            loading="lazy"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-3">Website Portofolio</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Website responsif untuk memperkenalkan profil, keahlian, dan memamerkan karya.
+          </p>
+          <a href="#" class="inline-flex items-center rounded-lg bg-primary px-5 py-2.5 font-semibold text-white hover:bg-secondary transition">
+            Lihat Detail
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+        <div class="h-48 overflow-hidden">
+          <img
+            src="https://sasanadigital.com/wp-content/uploads/2023/04/Penjelasan-Singkat-Landing-Page-1024x576.webp"
+            alt="Contoh desain landing page"
+            class="h-full w-full object-cover"
+            loading="lazy"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-3">Landing Page Produk</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Halaman promosi dengan informasi produk yang jelas dan tampilan yang menarik.
+          </p>
+          <a href="#" class="inline-flex items-center rounded-lg bg-primary px-5 py-2.5 font-semibold text-white hover:bg-secondary transition">
+            Lihat Detail
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+        <div class="h-48 overflow-hidden">
+          <img
+            src="https://storage.googleapis.com/fastwork-static/3688971d-8786-41d6-885c-3eb8a21a23a7.jpg"
+            alt="Contoh dashboard Excel interaktif"
+            class="h-full w-full object-cover"
+            loading="lazy"
+          >
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-3">Dashboard Interaktif</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Dashboard dengan susunan informasi yang rapi agar data mudah dipahami.
+          </p>
+          <a href="#" class="inline-flex items-center rounded-lg bg-primary px-5 py-2.5 font-semibold text-white hover:bg-secondary transition">
+            Lihat Detail
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact" class="bg-slate-950 text-gray-300">
+  <div class="container mx-auto px-4 py-14">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <h2 class="text-lg font-semibold text-white mb-4">Info Kontak</h2>
+        <p class="mb-2">Dina Nurfitriah</p>
+        <p>Email: dinahdandalion1102@gmail.com</p>
+      </div>
+
+      <div>
+        <h2 class="text-lg font-semibold text-white mb-4">Navigasi</h2>
+        <nav aria-label="Navigasi footer">
+          <ul class="space-y-2">
+            <li><a href="#home" class="hover:text-white transition">Home</a></li>
+            <li><a href="#tentang" class="hover:text-white transition">Tentang</a></li>
+            <li><a href="#proyek" class="hover:text-white transition">Proyek</a></li>
+            <li><a href="#contact" class="hover:text-white transition">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div>
+        <h2 class="text-lg font-semibold text-white mb-4">Media Sosial</h2>
+        <ul class="flex flex-wrap gap-3">
+          <li><span class="inline-block rounded-full border border-gray-600 px-4 py-2">Instagram</span></li>
+          <li><span class="inline-block rounded-full border border-gray-600 px-4 py-2">LinkedIn</span></li>
+          <li><span class="inline-block rounded-full border border-gray-600 px-4 py-2">GitHub</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 border-t border-gray-700 pt-6 text-sm text-gray-400">
+      &copy; 2026 Dina Nurfitriah. Hak cipta dilindungi.
+    </div>
+  </div>
+</footer>
+
+<!-- Script toggle menu mobile -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuToggle.addEventListener('click', () => {
+    const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+    menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+    menuToggle.setAttribute('aria-label', isExpanded ? 'Buka menu navigasi' : 'Tutup menu navigasi');
+    mobileMenu.classList.toggle('hidden', isExpanded);
+  });
+
+  mobileMenu.addEventListener('click', (event) => {
+    if (event.target.closest('a')) {
+      mobileMenu.classList.add('hidden');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Buka menu navigasi');
+    }
+  });
+</script>
+</body>
+</html>
